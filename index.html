@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>protfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link href="about me.html" />
+    <link rel="stylesheet" href="contact.html" />
+    <link rel="stylesheet" href="doc.html" />
+    <link href="Project/calculator.html" />
+  </head>
+  <body>
+    <div class="protfoilo-container">
+      <ul class="navlist">
+        <li><a href="#">Home</a></li>
+        <li><a href="about me.html">About</a></li>
+        <li><a href="to_do_list.html">Project</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="left-container">
+        <div class="icons">
+          <i class="fa-brands fa-facebook-f"></i>
+          <a
+            href="https://www.linkedin.com/in/sanjana-lodhi-256902273/"
+            target="_blank"
+          >
+            <i class="fa-brands fa-linkedin-in"></i
+          ></a>
+          <i class="fa-brands fa-twitter"></i>
+          <a href="https://github.com/SanjanaLodhi" target="_blank">
+            <i class="fa-brands fa-github"></i
+          ></a>
+        </div>
+        <div class="content">
+          <p class="intro">
+            Hi, I am Sanjna <span style="color: #5db9ee">Lodhi</span>
+          </p>
+          <h1>Web Developer.</h1>
+          <p
+            class="detail"
+            style="
+              font-size: 1.1rem;
+              color: #fff;
+              max-width: 38rem;
+              margin: 1.1rem 0 3rem 0;
+              line-height: 1.8rem;
+            "
+          >
+            Web developers use a variety of programming languages to write code.
+            They compile this code to create websites that are appealing,
+            functional and user-friendly. Learning in detail about the
+            intricacies of web development can help you understand this
+            profession better and decide if it is the right career choice for
+            you.
+          </p>
+          <div class="btn-container">
+            <button>Hire Me</button>
+            <button onclick="goBack()">View Project</button>
+            <script>
+              function goBack() {
+                window.location.href = "to_do_list.html";
+              }
+            </script>
+          </div>
+        </div>
+      </div>
+      <div class="right-container"></div>
+      <div class="design">
+        <div class="circle"></div>
+        <div class="circle"></div>
+      </div>
+    </div>
+  </body>
+</html>

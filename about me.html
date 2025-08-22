@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="doc.html">
+  <link rel="stylesheet" href="contact.html">
+  
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppin',sans-serif;>
+      box-sizing: border-box; 
+    }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #000;
+            background:#262525 ;
+            color: #fff;
+            
+        }
+        .navbar {
+            background-color:#262525;
+            overflow: hidden;
+            text-align: right; /* Aligning text to the right */
+            padding-right: 60px;
+            
+        }
+        .navbar a {
+            display: inline-block; /* Display links horizontally */
+            color: #f2f2f2;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+        .navbar a:hover {
+            background-color: blue;
+            color:white;
+        }
+      
+        
+        #text{
+          margin-top: 5%;
+          font-size: 30px;
+          margin-left: 50px; 
+          margin-bottom: 20px;
+        }
+        #text h1{
+          font-size: 60px;
+          margin-top: 2px;
+          margin-bottom: 80px;
+
+        }
+        #text h1 span{
+          color: #5DB9EE;
+          
+        }
+        #about{
+          padding: 80px,0;
+          color: ababab;
+          
+        }
+        .row{
+            display:flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding-left: 60px;
+        }
+        .about_col1{
+          flex-basis: 35%;
+
+        }
+        .about_col1 img{
+          width: 80%;
+          border-radius: 15px;
+          padding-left: 80px;
+        }
+        .about_col2{
+          flex-basis: 60%;
+        }
+        .sub-title{
+          font-size: 60px;
+          font-weight: 600;
+          color: #fff;
+        }
+        .tab-tittle{
+          display: flex;
+          margin: 20px,0,40px;
+        }
+        .tab-links{
+          margin-right: 50px;
+          font-size: 18px;
+          font-weight: 500;
+          cursor: pointer;
+          position: relative;
+        }
+        .tab-links::after{
+          content: "";
+          width: 0;
+          height: 3px;
+          color:#5DB9EE;
+          position: absolute;
+          left: 0;
+          bottom: -8px;
+          transition: 0.5s;
+        }
+        .tab-links.active::after{
+          width: 50%;
+        }
+        .tab-contents{
+          list-style: none;
+          margin: 10px,0;
+        }
+      .tab-contents ul li span{
+        color:#5DB9EE;
+        font-size: 14px;
+      }
+      .tab-contents{
+        display: none;
+      }
+      .tab-contents.active-tab{
+        display: block;
+      }
+      button{
+            background-color:#3877FF;
+            color:white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: left;
+            margin-left: 60px;
+            margin-top: 40px;
+      }
+    </style>
+    
+</head>
+<body>
+<div id="text">
+  <h1>Hi, I am Sanajna<span> Lodhi</span><br> From Bhopal</h1>
+  
+</div>
+
+<div id="about">
+  <div class="row">
+    
+    <div class="about_col2">
+      <h1 class="sub-title">About me</h1>
+      <p> I'm Sanjana Lodhi, a Artificial Intelligence and Data Science and Engineering student at Sagar Intitute of Science and Technology. </p>
+      <br>
+      
+      <div class="tab-tittle">
+        <p class="tab-links , active-link " onclick="opentab('Skills')">Skills</p>
+        <p class="tab-links" onclick="opentab('education')">Education</p>
+        <p class="tab-links"onclick="opentab('Hobby')">Hobby</p>
+      </div>
+      <div class="tab-contents , active-tab " id="Skills">
+  
+        <ul>
+          <li><span>HTML</span>  <br>HTML stands for HyperText Markup Language.</li>
+          <li><span>CSS</span><br> CSS is Cascading Style Sheets.</li>
+          <li><span>JavaScript</span><br>Enables you to create dynamically updating content, control multimedia.</li>
+          <li><span>Python</span><br>Python is an interpreted, object-oriented, high-level programming language.</li>
+          <li><span>C++</span><br>Gives a clear structure to programs and allows code to be reused, lowering development costs.</li>
+        </ul>
+      </div>
+      
+      <div class="tab-contents" id="education">
+        <ul>
+          <li><span>2020</span><br>I completed my 10th from Sarswati Vidya Mandir with 92%</li><br>
+          <li><span>2022</span><br>I completed my 10th from Sarswati Vidya Mandir with 86%.</li><br>
+          <li><span>2023-2026</span><br>BTec form SISTec</li>
+        
+        </ul>
+      </div>
+      <div class="tab-contents" id="Hobby">
+        <ul>
+          <li><span>Listening Music</span><br>I like Listening to Music</li><br>
+          <li><span>Book reading</span><br>I like a read a book.</li><br>
+          <li><span>Play Bedminton</span><br>I like Playing Badminton.</li><br>
+        </ul>
+      </div>
+    </div>
+  </div>
+ 
+</div>
+
+
+  
+  
+  <script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+
+       for(tablink of tablinks){
+        tablink.classList.remove("active-link")
+
+       }
+       for(tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab")
+
+       }
+      
+       document.getElementById(tabname).classList.add("active-tab")
+
+    }
+   
+  </script>
+  <button class="back-button" onclick="goBack()" >Back</button>
+</div>
+<script>
+  function goBack() {
+      window.location.href="index.html";
+  }
+</script>
+</div>
+</body>
+</html>

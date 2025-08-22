@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Projects</title>
+    <style>
+      body {
+        background-color: white;
+      }
+
+      .project {
+        display: none;
+        background-color: aqua;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        text-align: center;
+      }
+      .project img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+      }
+      .project h2 {
+        margin-top: 0;
+        margin-bottom: 10px;
+        color: #333;
+      }
+      .project p {
+        color: #666;
+        margin-bottom: 20px;
+      }
+      .btn {
+        background-color: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        padding: 10px 20px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="project" id="project1">
+      <img
+        src="Img/cal.png"
+        alt="Project 1 Image"
+        style="height: 100px; width: 200px"
+      />
+      <h2>Project 1: Calculator</h2>
+      <p>Description of Project 1 goes here.</p>
+      <a href="to_do_list.html" class="btn">View Project</a>
+    </div>
+
+    <div class="project" id="project2">
+      <img
+        src="Img/greatest.png"
+        alt="Project 2 Image"
+        style="height: 100px; width: 200px"
+      />
+      <h2>Project 2: Check Greatest Number</h2>
+      <p>Description of Project 2 goes here.</p>
+      <a href="Project/Greatest.html" class="btn">View Project</a>
+    </div>
+
+    <div class="project" id="project2">
+      <img
+        src="Img/greatest.png"
+        alt="Project 2 Image"
+        style="height: 100px; width: 200px"
+      />
+      <h2>Project 3: Check Greatest Number</h2>
+      <p>Description of Project 2 goes here.</p>
+      <a href="Project/Greatest.html" class="btn">View Project</a>
+    </div>
+
+    <!-- Add more project divs as needed -->
+
+    <button onclick="prevProject()" class="btn">Previous</button>
+    <button onclick="nextProject()" class="btn">Next</button>
+
+    <script>
+      var currentProject = 1;
+      showProject(currentProject);
+
+      function showProject(n) {
+        var projects = document.getElementsByClassName("project");
+        if (n > projects.length) {
+          currentProject = 1;
+        }
+        if (n < 1) {
+          currentProject = projects.length;
+        }
+        for (var i = 0; i < projects.length; i++) {
+          projects[i].style.display = "none";
+        }
+        projects[currentProject - 1].style.display = "block";
+      }
+
+      function prevProject() {
+        showProject((currentProject -= 1));
+      }
+
+      function nextProject() {
+        showProject((currentProject += 1));
+      }
+    </script>
+  </body>
+</html>
